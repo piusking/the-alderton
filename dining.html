@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Mercer Brasserie &amp; Wellness — The Alderton</title>
+  <meta name="description" content="Seasonal dining at The Mercer Brasserie and private thermal wellness at The Subterranean Bathhouse inside The Alderton, SoHo New York." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.29/dist/lenis.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="site-header site-header--solid">
+    <div class="container header-inner">
+      <nav class="nav-group nav-group--left" aria-label="Primary Navigation">
+        <a href="rooms.html" class="nav-link">Suites</a>
+        <a href="dining.html" class="nav-link is-active">Dining &amp; Wellness</a>
+        <a href="contact.html" class="nav-link">Location</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+
+      <a href="index.html" class="brand-mark">
+        <span class="brand-mark__name">The Alderton</span>
+        <span class="brand-mark__city">New York</span>
+      </a>
+
+      <div class="nav-group nav-group--right">
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="header-cta">Reserve</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Mobile Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="index.html" class="mobile-drawer__link">
+        <span>Home</span>
+        <span class="mobile-drawer__num">01</span>
+      </a>
+      <a href="rooms.html" class="mobile-drawer__link">
+        <span>Rooms &amp; Suites</span>
+        <span class="mobile-drawer__num">02</span>
+      </a>
+      <a href="dining.html" class="mobile-drawer__link">
+        <span>Dining &amp; Wellness</span>
+        <span class="mobile-drawer__num">03</span>
+      </a>
+      <a href="contact.html" class="mobile-drawer__link">
+        <span>Reservations</span>
+        <span class="mobile-drawer__num">04</span>
+      </a>
+    </nav>
+    <div class="mobile-drawer__meta">
+      <p>48 Mercer Street, SoHo, New York, NY 10013</p>
+      <p>Front Desk: +1 (212) 555-0194 &middot; reservations@thealderton.com</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Dark Obsidian Intro -->
+    <section class="section-pad experience-section" style="padding-top: calc(var(--nav-height) + 4.5rem); border-bottom: 1px solid var(--line-light);">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow eyebrow--light">Sustenance &amp; Stillness</span>
+          <h1 class="display-title hero__title" style="margin-bottom: 1.5rem;">Seasonal dining, thermal waters,<br />and focused recovery.</h1>
+          <p class="hero__subtitle" style="max-width: 600px;">
+            The Mercer Brasserie pairs Hudson Valley produce with wood-fired cooking, while our residents-only subterranean bathhouse offers genuine stillness beneath SoHo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Mercer Brasserie -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="experience-row">
+          <div class="experience-row__media reveal-img">
+            <img src="images/brasserie.jpg" alt="The Mercer Brasserie dining room with dark oiled walnut paneling and pendant lighting" />
+          </div>
+          <div class="reveal" style="--delay: 0.1s;">
+            <span class="eyebrow">The Mercer Brasserie</span>
+            <h2 class="display-title experience-row__title">Seasonal cooking, grounded in craft.</h2>
+            <p class="experience-row__desc">
+              Led by Executive Chef Julian Vance, The Mercer Brasserie serves uncomplicated seasonal dishes built around Hudson Valley farms, wood-fired mains, and a focused cellar list.
+            </p>
+            <p class="statement__body" style="font-size: 0.94rem; margin-bottom: 1.75rem;">
+              Oiled walnut paneling, acoustic ceiling treatments, and low ambient lighting make the dining room equally suited to morning executive briefings and unhurried evening service.
+            </p>
+            <ul class="detail-list">
+              <li><span class="detail-list__key">Daily Hours</span> <span>06:30 &ndash; 22:30 (Bar until 00:00 Fri &amp; Sat)</span></li>
+              <li><span class="detail-list__key">Breakfast</span> <span>06:30 &ndash; 10:30 (Walk-in seating for guests)</span></li>
+              <li><span class="detail-list__key">Lunch &amp; Dinner</span> <span>12:00 &ndash; 22:30 (Reservations recommended)</span></li>
+              <li><span class="detail-list__key">Private Dining</span> <span>12-seat enclosed room for executive dinners</span></li>
+            </ul>
+            <a href="contact.html" class="btn btn--dark">Reserve A Table</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Subterranean Bathhouse -->
+    <section class="section-pad" id="wellness" style="background-color: var(--bg-stone-alt); border-top: 1px solid var(--line-dark);">
+      <div class="container">
+        <div class="experience-row experience-row--reverse">
+          <div class="experience-row__media reveal-img">
+            <img src="images/bathhouse.jpg" alt="Subterranean limestone bathhouse pool with glass cedar sauna and architectural lightwells" />
+          </div>
+          <div class="reveal" style="--delay: 0.1s;">
+            <span class="eyebrow">Residents Wellness</span>
+            <h2 class="display-title experience-row__title">The Subterranean Bathhouse</h2>
+            <p class="experience-row__desc">
+              Carved beneath the Mercer Street courtyard, our thermal floor is reserved exclusively for hotel guests. Move between the heated slate soaking pool, cold plunge, and cedar dry sauna without crowds.
+            </p>
+            <p class="statement__body" style="font-size: 0.94rem; margin-bottom: 1.75rem;">
+              An adjacent 24-hour Technogym studio provides strength racks, cardio equipment, and mobility space accessible anytime via room keycard.
+            </p>
+            <ul class="detail-list">
+              <li><span class="detail-list__key">Bathhouse Hours</span> <span>07:00 &ndash; 21:00 Daily (Complimentary for guests)</span></li>
+              <li><span class="detail-list__key">Thermal Suite</span> <span>Heated soaking pool, cold plunge, cedar dry sauna</span></li>
+              <li><span class="detail-list__key">Fitness Studio</span> <span>Open 24 Hours (Keycard access)</span></li>
+              <li><span class="detail-list__key">In-Room Therapy</span> <span>Private recovery massage available via concierge</span></li>
+            </ul>
+            <a href="contact.html" class="btn btn--outline-dark">Enquire About Wellness</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">The Alderton</p>
+          <p class="footer-note">
+            48 Mercer Street, SoHo<br />
+            New York, NY 10013<br /><br />
+            +1 (212) 555-0194<br />
+            reservations@thealderton.com
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+            <li><a href="dining.html">The Mercer Brasserie</a></li>
+            <li><a href="dining.html#wellness">Bathhouse &amp; Fitness</a></li>
+            <li><a href="contact.html">Direct Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Guest Info</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Airport Transfers</a></li>
+            <li><a href="contact.html">Corporate &amp; Extended Stays</a></li>
+            <li><a href="contact.html">Accessibility</a></li>
+            <li><a href="contact.html">Cancellation Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Concierge Hours</h4>
+          <ul class="footer-links">
+            <li>Front Desk: 24 Hours</li>
+            <li>Brasserie: 06:30 &ndash; 22:30</li>
+            <li>Bathhouse: 07:00 &ndash; 21:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 The Alderton New York. All rights reserved.</p>
+        <p>Direct Reservations &middot; Automated AI Concierge Enabled</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lenis@1.3.29/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+
+  <script>
+    window.CONCIERGE_CONFIG = {
+      brandName: 'The Alderton Concierge',
+      subtitle: 'Front Desk & Reservations · 24/7',
+      webhookUrl: 'https://p01--n8n--6s6w692hslrz.code.run/webhook/hotel-concierge',
+      accentColor: '#121315',
+      welcomeMessage: 'Welcome to The Alderton. Ask about suite specifications, request an exact multi-night stay quote, or arrange an airport transfer.',
+      quickReplies: [
+        'Compare room rates',
+        'Calculate a 3-night stay',
+        'Airport pickup details',
+        'Check-in & cancellation policy'
+      ]
+    };
+  </script>
+  <script src="js/concierge-widget.js" defer></script>
+</body>
+</html>

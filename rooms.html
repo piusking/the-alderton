@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suites &amp; Residences — The Alderton New York</title>
+    <meta
+      name="description"
+      content="Acoustic-insulated guest rooms, corner suites, and private penthouses in SoHo, New York."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/lenis@1.3.29/dist/lenis.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header site-header--solid">
+      <div class="container header-inner">
+        <nav class="nav-group nav-group--left" aria-label="Primary Navigation">
+          <a href="rooms.html" class="nav-link is-active">Suites</a>
+          <a href="dining.html" class="nav-link">Dining &amp; Wellness</a>
+          <a href="contact.html" class="nav-link">Location</a>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+
+        <a href="index.html" class="brand-mark">
+          <span class="brand-mark__name">The Alderton</span>
+          <span class="brand-mark__city">New York</span>
+        </a>
+
+        <div class="nav-group nav-group--right">
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="contact.html" class="header-cta">Reserve</a>
+        </div>
+      </div>
+    </header>
+
+    <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+        <a href="index.html" class="mobile-drawer__link">
+          <span>Home</span>
+          <span class="mobile-drawer__num">01</span>
+        </a>
+        <a href="rooms.html" class="mobile-drawer__link">
+          <span>Rooms &amp; Suites</span>
+          <span class="mobile-drawer__num">02</span>
+        </a>
+        <a href="dining.html" class="mobile-drawer__link">
+          <span>Dining &amp; Wellness</span>
+          <span class="mobile-drawer__num">03</span>
+        </a>
+        <a href="contact.html" class="mobile-drawer__link">
+          <span>Reservations</span>
+          <span class="mobile-drawer__num">04</span>
+        </a>
+      </nav>
+      <div class="mobile-drawer__meta">
+        <p>48 Mercer Street, SoHo, New York, NY 10013</p>
+        <p>
+          Front Desk: +1 (212) 555-0194 &middot; reservations@thealderton.com
+        </p>
+      </div>
+    </aside>
+
+    <main>
+      <section
+        class="section-pad"
+        style="
+          padding-top: calc(var(--nav-height) + 4rem);
+          padding-bottom: clamp(2.5rem, 5vw, 4rem);
+        "
+      >
+        <div class="container">
+          <div
+            class="statement-grid"
+            style="
+              border-bottom: 1px solid var(--line-dark);
+              padding-bottom: clamp(2.5rem, 5vw, 4rem);
+            "
+          >
+            <div class="reveal">
+              <span class="eyebrow">Accommodations</span>
+              <h1 class="display-title statement__heading">
+                Acoustic quietude &amp; executive utility.
+              </h1>
+            </div>
+            <div class="reveal" style="--delay: 0.1s">
+              <p class="statement__body">
+                Every room and residence at The Alderton is acoustic-sealed with
+                triple-glazed windows, warm limestone plaster, oiled walnut
+                millwork, and dedicated gigabit fiber.
+              </p>
+              <p class="eyebrow" style="margin-bottom: 0">
+                Direct Bookings: Complimentary 14:00 late check-out &middot;
+                Zero destination fees
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" style="padding-top: 0">
+        <div class="container">
+          <!-- Category 1: Alderton King -->
+          <article class="room-detail-row" id="alderton-king">
+            <div class="suite-card__media reveal-img" style="margin-bottom: 0">
+              <img
+                src="images/king.jpg"
+                alt="Alderton King bedroom with walnut writing desk and factory windows"
+              />
+            </div>
+            <div class="reveal" style="--delay: 0.08s">
+              <span class="eyebrow" style="margin-bottom: 0.75rem"
+                >Category 01</span
+              >
+              <div class="suite-card__top" style="margin-bottom: 1rem">
+                <h2
+                  class="display-title"
+                  style="font-size: clamp(2rem, 3.6vw, 2.9rem)"
+                >
+                  Alderton King
+                </h2>
+                <p class="suite-card__rate" style="font-size: 1.15rem">
+                  $340 <span>/ night</span>
+                </p>
+              </div>
+              <p class="suite-card__specs" style="margin-bottom: 1.25rem">
+                38 m&sup2; (410 sq ft) &middot; King Bed &middot; Up to 2 Guests
+                &middot; Courtyard View
+              </p>
+              <p
+                class="suite-card__desc"
+                style="max-width: none; margin-bottom: 1.75rem"
+              >
+                A quiet downtown sanctuary featuring a full walnut workstation,
+                wired gigabit Ethernet, blackout drapery, and a heated limestone
+                bathroom with rainfall marble shower.
+              </p>
+              <ul class="detail-list">
+                <li>
+                  <span class="detail-list__key">Workspace</span>
+                  <span>Walnut desk, fiber port &amp; Wi-Fi 6</span>
+                </li>
+                <li>
+                  <span class="detail-list__key">Acoustics</span>
+                  <span>Triple-glazed windows &amp; STC-65 insulation</span>
+                </li>
+                <li>
+                  <span class="detail-list__key">Comfort</span>
+                  <span>In-room espresso, honors bar, 400TC linen</span>
+                </li>
+                <li>
+                  <span class="detail-list__key">Bathroom</span>
+                  <span>Walk-in rainfall shower, heated stone floor</span>
+                </li>
+              </ul>
+              <div class="room-detail-row__actions">
+                <a href="contact.html?suite=Alderton+King" class="btn btn--dark"
+                  >Check Dates</a
+                >
+                <a href="contact.html" class="btn btn--outline-dark">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Category 2: Mercer Corner Suite -->
+          <article
+            class="room-detail-row room-detail-row--reverse"
+            id="mercer-corner"
+          >
+            <div
+              class="suite-card__media room-detail-row__media reveal-img"
+              style="margin-bottom: 0"
+            >
+              <img
+                src="images/corner-suite.jpg"
+                alt="Mercer Corner Suite parlor with charcoal linen sofa and tall factory windows"
+              />
+            </div>
+            <div class="reveal" style="--delay: 0.08s">
+              <span class="eyebrow" style="margin-bottom: 0.75rem"
+                >Category 02</span
+              >
+              <div class="suite-card__top" style="margin-bottom: 1rem">
+                <h2
+                  class="display-title"
+                  style="font-size: clamp(2rem, 3.6vw, 2.9rem)"
+                >
+                  Mercer Corner Suite
+                </h2>
+                <p class="suite-card__rate" style="font-size: 1.15rem">
+                  $490 <span>/ night</span>
+                </p>
+              </div>
+              <p class="suite-card__specs" style="margin-bottom: 1.25rem">
+                64 m&sup2; (690 sq ft) &middot; King + Parlor &middot; Up to 3
+                Guests &middot; Dual SoHo Exposure
+              </p>
+              <p
+                class="suite-card__desc"
+                style="max-width: none; margin-bottom: 1.75rem"
+              >
+                Anchored by dual-aspect cast-iron windows, separating a private
+                meeting parlor from the bedroom. Includes a freestanding stone
+                soaking tub and complimentary daily pressing for two garments.
+              </p>
+              <ul class="detail-list">
+                <li>
+                  <span class="detail-list__key">Layout</span>
+                  <span>Separate lounge parlor &amp; corner exposure</span>
+                </li>
+                <li>
+                  <span class="detail-list__key">Bath</span>
+                  <span>Freestanding stone soaking tub &amp; dual vanity</span>
+                </li>
+                <li>
+                  <span class="detail-list__key">Utility</span>
+                  <span>Wired executive desk &amp; private bar</span>
+                </li>
+                <li>
+                  <span class="detail-list__key">Inclusions</span>
+                  <span>Complimentary pressing (2 items daily)</span>
+                </li>
+              </ul>
+              <div class="room-detail-row__actions">
+                <a
+                  href="contact.html?suite=Mercer+Corner+Suite"
+                  class="btn btn--dark"
+                  >Check Dates</a
+                >
+                <a href="contact.html" class="btn btn--outline-dark">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Category 3: Penthouse Residence -->
+          <article class="room-detail-row" id="penthouse-residence">
+            <div class="suite-card__media reveal-img" style="margin-bottom: 0">
+              <img
+                src="images/penthouse.jpg"
+                alt="The Penthouse Residence dining room opening onto a private limestone terrace"
+              />
+            </div>
+            <div class="reveal" style="--delay: 0.08s">
+              <span class="eyebrow" style="margin-bottom: 0.75rem"
+                >Signature Residence</span
+              >
+              <div class="suite-card__top" style="margin-bottom: 1rem">
+                <h2
+                  class="display-title"
+                  style="font-size: clamp(2rem, 3.6vw, 2.9rem)"
+                >
+                  The Penthouse Residence
+                </h2>
+                <p class="suite-card__rate" style="font-size: 1.15rem">
+                  $780 <span>/ night</span>
+                </p>
+              </div>
+              <p class="suite-card__specs" style="margin-bottom: 1.25rem">
+                112 m&sup2; (1,200 sq ft) &middot; 2 Bedrooms &middot; Up to 4
+                Guests &middot; Private Terrace
+              </p>
+              <p
+                class="suite-card__desc"
+                style="max-width: none; margin-bottom: 1.75rem"
+              >
+                Our top-floor two-bedroom residence with a six-seat walnut
+                dining table, private service pantry, 30 m&sup2; limestone
+                rooftop terrace, and complimentary round-trip chauffeur
+                transfer.
+              </p>
+              <ul class="detail-list">
+                <li>
+                  <span class="detail-list__key">Terrace</span>
+                  <span>30 m&sup2; private rooftop outdoor lounge</span>
+                </li>
+                <li>
+                  <span class="detail-list__key">Dining</span>
+                  <span>Six-seat walnut table &amp; private pantry</span>
+                </li>
+                <li>
+                  <span class="detail-list__key">Transfers</span>
+                  <span>Complimentary round-trip JFK / LGA / EWR car</span>
+                </li>
+                <li>
+                  <span class="detail-list__key">Service</span>
+                  <span
+                    >Dedicated desk liaison &amp; priority Brasserie
+                    seating</span
+                  >
+                </li>
+              </ul>
+              <div class="room-detail-row__actions">
+                <a
+                  href="contact.html?suite=The+Penthouse+Residence"
+                  class="btn btn--dark"
+                  >Request Residence</a
+                >
+                <a href="contact.html" class="btn btn--outline-dark"
+                  >Extended Stays</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-brand">The Alderton</p>
+            <p class="footer-note">
+              48 Mercer Street, SoHo<br />
+              New York, NY 10013<br /><br />
+              +1 (212) 555-0194<br />
+              reservations@thealderton.com
+            </p>
+          </div>
+
+          <div>
+            <h4 class="footer-col__title">Explore</h4>
+            <ul class="footer-links">
+              <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+              <li><a href="dining.html">The Mercer Brasserie</a></li>
+              <li>
+                <a href="dining.html#wellness">Bathhouse &amp; Fitness</a>
+              </li>
+              <li><a href="contact.html">Direct Reservations</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col__title">Guest Info</h4>
+            <ul class="footer-links">
+              <li><a href="contact.html">Airport Transfers</a></li>
+              <li><a href="contact.html">Corporate &amp; Extended Stays</a></li>
+              <li><a href="contact.html">Accessibility</a></li>
+              <li><a href="contact.html">Cancellation Policy</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col__title">Concierge Hours</h4>
+            <ul class="footer-links">
+              <li>Front Desk: 24 Hours</li>
+              <li>Brasserie: 06:30 &ndash; 22:30</li>
+              <li>Bathhouse: 07:00 &ndash; 21:00</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 The Alderton New York. All rights reserved.</p>
+          <p>Direct Reservations &middot; Automated AI Concierge Enabled</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/lenis@1.3.29/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+      window.CONCIERGE_CONFIG = {
+        brandName: "The Alderton Concierge",
+        subtitle: "Front Desk & Reservations · 24/7",
+        webhookUrl:
+          "https://p01--n8n--6s6w692hslrz.code.run/webhook/hotel-concierge",
+        accentColor: "#121315",
+        welcomeMessage:
+          "Welcome to The Alderton. Ask about suite specifications, request an exact multi-night stay quote, or arrange an airport transfer.",
+        quickReplies: [
+          "Compare room rates",
+          "Calculate a 3-night stay",
+          "Airport pickup details",
+          "Check-in & cancellation policy",
+        ],
+      };
+    </script>
+    <script src="js/concierge-widget.js" defer></script>
+  </body>
+</html>
